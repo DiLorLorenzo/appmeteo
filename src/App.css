@@ -1,0 +1,12 @@
+.custom-card {
+  background: #d1d7dd !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 16px !important;
+}
+.customTitle {
+  font-family: "Notable", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+}
